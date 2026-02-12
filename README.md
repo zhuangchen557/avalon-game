@@ -82,3 +82,40 @@ npm run dev
 
 ## 📄 许可证
 MIT License
+
+---
+
+## ☁️ 在线部署（推荐）
+
+### 快速部署到 Vercel + Railway（免费）
+
+无需安装 Node.js，直接部署到云端和同学一起玩！
+
+#### 步骤 1：部署后端到 Railway
+1. 访问 https://railway.app
+2. 用 GitHub 登录
+3. 点击 "New Project" → "Deploy from GitHub repo"
+4. 选择你的仓库，选择 `backend` 目录
+5. 等待部署完成，复制后端地址（如 `https://avalon-game-backend.railway.app`）
+
+#### 步骤 2：部署前端到 Vercel
+1. 访问 https://vercel.com
+2. 用 GitHub 登录
+3. 点击 "Add New Project" → 导入你的仓库
+4. Root Directory 选择 `frontend`
+5. 添加环境变量：
+   - `VITE_SERVER_URL` = 你的 Railway 后端地址
+6. 等待部署完成，获取前端地址
+
+#### 步骤 3：配置 CORS
+1. 回到 Railway 后端项目
+2. 在 Variables 中添加：
+   - `CORS_ORIGIN` = 你的 Vercel 前端地址
+3. Railway 会自动重新部署
+
+#### 开始游戏！
+- 访问你的 Vercel 前端地址
+- 创建房间，分享链接给同学
+- 一起在线玩阿瓦隆！
+
+详细教程：查看 [DEPLOYMENT_VERCEL_RAILWAY.md](DEPLOYMENT_VERCEL_RAILWAY.md)
